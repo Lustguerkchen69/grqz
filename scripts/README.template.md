@@ -10,6 +10,7 @@ Last Update: {utcDateTime}
 ## "Pinned repos"
 
 [yt-dlp](//github.com/yt-dlp/yt-dlp)  
+[yt-dlp-bgptp](//github.com/grqz/yt-dlp-bgptp)  
 [bgutil-ytdlp-pot-provider](//github.com/Brainicism/bgutil-ytdlp-pot-provider)  
 [yt-dlp-apple-webkit-jsi](//github.com/grqz/yt-dlp-apple-webkit-jsi)  
 [ssl_imp](//github.com/grqz/ssl_imp)
